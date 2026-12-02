@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 398,
       "digest": "sha256:50ac236a5002b43e0bef8d24494dbc92d93c7bdad21507e24d7480ccdd42cf07",
-      "download_count": 8,
+      "download_count": 130,
       "created_at": "2026-12-01T16:59:45Z",
       "updated_at": "2026-12-01T16:59:45Z",
       "browser_download_url": "https://github.com/smol-machines/smolvm/releases/download/v1.38.2/checksums.sha256"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 46623122,
       "digest": "sha256:0bde866ba6fbf832716237d665d440c9b1f739d6a093de703466febb333f66a1",
-      "download_count": 17,
+      "download_count": 130,
       "created_at": "2026-12-01T16:59:44Z",
       "updated_at": "2026-12-01T16:59:49Z",
       "browser_download_url": "https://github.com/smol-machines/smolvm/releases/download/v1.38.2/smolvm-1.38.2-darwin-arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 55226287,
       "digest": "sha256:e62323b2c0489b69bc7301816b3f20e1f3692978423d43bb3f1604dcfe13498a",
-      "download_count": 9,
+      "download_count": 47,
       "created_at": "2026-12-01T16:59:45Z",
       "updated_at": "2026-12-01T16:59:49Z",
       "browser_download_url": "https://github.com/smol-machines/smolvm/releases/download/v1.38.2/smolvm-1.38.2-linux-arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 57842905,
       "digest": "sha256:e3bd8e348e3c7eda4cca44fc120cd37ef5aa8f9330c827cb025b5df36fcf49b4",
-      "download_count": 12,
+      "download_count": 211,
       "created_at": "2026-12-01T16:59:45Z",
       "updated_at": "2026-12-01T16:59:50Z",
       "browser_download_url": "https://github.com/smol-machines/smolvm/releases/download/v1.38.2/smolvm-1.38.2-linux-x86_64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 46797579,
       "digest": "sha256:5e0b16f871c0927ee674fae1100e4da49455c383dbc8dc634006f662d2169163",
-      "download_count": 6,
+      "download_count": 69,
       "created_at": "2026-12-01T16:59:45Z",
       "updated_at": "2026-12-01T16:59:49Z",
       "browser_download_url": "https://github.com/smol-machines/smolvm/releases/download/v1.38.2/smolvm-1.38.2-windows-x86_64.zip"
