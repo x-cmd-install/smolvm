@@ -14,11 +14,11 @@ x install smolvm
 
 ## Code insight
 
-Total: **456,303** lines of code across **918** files in the top 5 languages.
+Total: **458,359** lines of code across **919** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 417,274 | 22,451 | 35,784 | 692 |
+| Rust | 419,330 | 22,572 | 35,914 | 693 |
 | Sh | 20,393 | 4,866 | 3,466 | 142 |
 | Json | 10,844 | 0 | 0 | 16 |
 | Python | 4,362 | 148 | 456 | 42 |
@@ -33,27 +33,27 @@ Total: **456,303** lines of code across **918** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.38.2` (2026-12-01)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 7,266 · **Forks**: 387 · **Open issues**: 360 · **Contributors**: 76
+- **Stars**: 7,278 · **Forks**: 389 · **Open issues**: 360 · **Contributors**: 76
 
 ## Totals (cumulative)
 
-- **Releases**: 218 · **Merged PRs**: 1887 · **Open PRs**: 59 · **Closed issues**: 324 · **Open issues**: 36 · **Commits**: 2613
+- **Releases**: 218 · **Merged PRs**: 1899 · **Open PRs**: 56 · **Closed issues**: 325 · **Open issues**: 35 · **Commits**: 2625
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 25 | 373 | 29 | 37 | 16 | 432 |
-| last60d | 2026-10-02 | 66 | 778 | 49 | 86 | 25 | 794 |
-| 90d | 2026-09-02 | 93 | 1095 | 55 | 141 | 27 | 1122 |
-| last180d | 2026-06-04 | 100 | 1664 | 59 | 246 | 32 | 1818 |
-| 360d | 2025-12-06 | 100 | 1885 | 59 | 324 | 36 | 2450 |
-| last720d | 2024-12-11 | 100 | 1885 | 59 | 324 | 36 | 2613 |
+| 30d | 2026-11-02 | 24 | 379 | 22 | 37 | 15 | 444 |
+| last60d | 2026-10-03 | 65 | 786 | 46 | 85 | 24 | 806 |
+| 90d | 2026-09-03 | 93 | 1101 | 52 | 141 | 26 | 1134 |
+| last180d | 2026-06-05 | 100 | 1670 | 56 | 246 | 31 | 1830 |
+| 360d | 2025-12-07 | 100 | 1897 | 56 | 325 | 35 | 2462 |
+| last720d | 2024-12-12 | 100 | 1897 | 56 | 325 | 35 | 2625 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for smolvm lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:41:39Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:35:23Z._
