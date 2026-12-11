@@ -14,13 +14,13 @@ x install smolvm
 
 ## 代码洞察
 
-合计: **466,059** 行代码（覆盖前 5 种语言、共 **896** 个文件）。
+合计: **468,004** 行代码（覆盖前 5 种语言、共 **898** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 429,290 | 23,284 | 36,517 | 699 |
-| Sh | 20,166 | 4,769 | 3,429 | 133 |
-| Json | 9,745 | 0 | 0 | 5 |
+| Rust | 431,081 | 23,354 | 36,606 | 701 |
+| Sh | 20,243 | 4,777 | 3,432 | 133 |
+| Json | 9,822 | 0 | 0 | 5 |
 | Python | 3,676 | 108 | 372 | 33 |
 | Toml | 1,670 | 133 | 252 | 26 |
 
@@ -32,38 +32,38 @@ x install smolvm
 
 ## 发布
 
-- **最新版本**: `v1.40.11` (2026-12-10)
-- **最近提交**: 2026-12-10
+- **最新版本**: `v1.40.14` (2026-12-11)
+- **最近提交**: 2026-12-11
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 7,345 · **Fork**: 399 · **开放 issue**: 371 · **贡献者**: 77
+- **Star**: 7,347 · **Fork**: 400 · **开放 issue**: 375 · **贡献者**: 78
 
 ## 累计统计
 
-- **发布数**: 237 · **已合并 PR**: 1994 · **开放 PR**: 63 · **已关闭 issue**: 342 · **开放 issue**: 29 · **提交数**: 2721
+- **发布数**: 240 · **已合并 PR**: 2007 · **开放 PR**: 65 · **已关闭 issue**: 345 · **开放 issue**: 30 · **提交数**: 2734
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 42 | 409 | 23 | 43 | 10 | 482 |
-| last60d | 2026-10-11 | 66 | 726 | 46 | 81 | 17 | 781 |
-| 90d | 2026-09-11 | 100 | 1120 | 58 | 135 | 21 | 1177 |
-| last180d | 2026-06-13 | 100 | 1746 | 63 | 261 | 23 | 1887 |
-| 360d | 2025-12-15 | 100 | 1992 | 63 | 342 | 29 | 2557 |
-| last720d | 2024-12-20 | 100 | 1992 | 63 | 342 | 29 | 2721 |
+| 30d | 2026-11-11 | 44 | 422 | 25 | 46 | 11 | 495 |
+| last60d | 2026-10-12 | 69 | 718 | 47 | 80 | 18 | 794 |
+| 90d | 2026-09-12 | 100 | 1130 | 60 | 138 | 22 | 1190 |
+| last180d | 2026-06-14 | 100 | 1755 | 65 | 262 | 24 | 1900 |
+| 360d | 2025-12-16 | 100 | 2005 | 65 | 345 | 30 | 2570 |
+| last720d | 2024-12-21 | 100 | 2005 | 65 | 345 | 30 | 2734 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.sha256](https://github.com/smol-machines/smolvm/releases/download/v1.40.11/checksums.sha256) | 402 B | `other` |
-| [smolvm-1.40.11-darwin-arm64.tar.gz](https://github.com/smol-machines/smolvm/releases/download/v1.40.11/smolvm-1.40.11-darwin-arm64.tar.gz) | 45.7 MiB | `native/darwin/arm64` |
-| [smolvm-1.40.11-linux-arm64.tar.gz](https://github.com/smol-machines/smolvm/releases/download/v1.40.11/smolvm-1.40.11-linux-arm64.tar.gz) | 54.2 MiB | `native/linux/arm64` |
-| [smolvm-1.40.11-linux-x86_64.tar.gz](https://github.com/smol-machines/smolvm/releases/download/v1.40.11/smolvm-1.40.11-linux-x86_64.tar.gz) | 56.7 MiB | `native/linux/x64` |
-| [smolvm-1.40.11-windows-x86_64.zip](https://github.com/smol-machines/smolvm/releases/download/v1.40.11/smolvm-1.40.11-windows-x86_64.zip) | 45.5 MiB | `native/win/x64` |
+| [checksums.sha256](https://github.com/smol-machines/smolvm/releases/download/v1.40.14/checksums.sha256) | 402 B | `other` |
+| [smolvm-1.40.14-darwin-arm64.tar.gz](https://github.com/smol-machines/smolvm/releases/download/v1.40.14/smolvm-1.40.14-darwin-arm64.tar.gz) | 45.9 MiB | `native/darwin/arm64` |
+| [smolvm-1.40.14-linux-arm64.tar.gz](https://github.com/smol-machines/smolvm/releases/download/v1.40.14/smolvm-1.40.14-linux-arm64.tar.gz) | 54.3 MiB | `native/linux/arm64` |
+| [smolvm-1.40.14-linux-x86_64.tar.gz](https://github.com/smol-machines/smolvm/releases/download/v1.40.14/smolvm-1.40.14-linux-x86_64.tar.gz) | 56.9 MiB | `native/linux/x64` |
+| [smolvm-1.40.14-windows-x86_64.zip](https://github.com/smol-machines/smolvm/releases/download/v1.40.14/smolvm-1.40.14-windows-x86_64.zip) | 45.6 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ smolvm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T16:26:28Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T17:22:16Z._
