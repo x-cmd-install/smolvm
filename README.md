@@ -14,11 +14,11 @@ x install smolvm
 
 ## Code insight
 
-Total: **468,536** lines of code across **898** files in the top 5 languages.
+Total: **468,788** lines of code across **898** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 431,588 | 23,372 | 36,640 | 701 |
+| Rust | 431,840 | 23,379 | 36,650 | 701 |
 | Sh | 20,268 | 4,778 | 3,436 | 133 |
 | Json | 9,822 | 0 | 0 | 5 |
 | Python | 3,676 | 108 | 372 | 33 |
@@ -32,38 +32,38 @@ Total: **468,536** lines of code across **898** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.41.1` (2026-12-13)
-- **Last commit**: 2026-12-14
+- **Latest**: `v1.41.2` (2026-12-15)
+- **Last commit**: 2026-12-15
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 7,357 · **Forks**: 401 · **Open issues**: 376 · **Contributors**: 81
+- **Stars**: 7,384 · **Forks**: 403 · **Open issues**: 382 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 242 · **Merged PRs**: 2019 · **Open PRs**: 69 · **Closed issues**: 349 · **Open issues**: 27 · **Commits**: 2745
+- **Releases**: 243 · **Merged PRs**: 2024 · **Open PRs**: 72 · **Closed issues**: 352 · **Open issues**: 30 · **Commits**: 2750
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 43 | 392 | 27 | 48 | 8 | 313 |
-| last60d | 2026-10-15 | 64 | 671 | 50 | 77 | 13 | 671 |
-| 90d | 2026-09-15 | 100 | 1104 | 63 | 139 | 19 | 1142 |
-| last180d | 2026-06-17 | 100 | 1751 | 69 | 264 | 21 | 1872 |
-| 360d | 2025-12-19 | 100 | 2016 | 69 | 349 | 27 | 2581 |
-| last720d | 2024-12-24 | 100 | 2016 | 69 | 349 | 27 | 2745 |
+| 30d | 2026-11-15 | 43 | 385 | 34 | 51 | 11 | 318 |
+| last60d | 2026-10-16 | 64 | 666 | 53 | 76 | 16 | 676 |
+| 90d | 2026-09-16 | 100 | 1095 | 65 | 139 | 21 | 1147 |
+| last180d | 2026-06-18 | 100 | 1753 | 72 | 267 | 24 | 1877 |
+| 360d | 2025-12-20 | 100 | 2022 | 72 | 352 | 30 | 2587 |
+| last720d | 2024-12-25 | 100 | 2022 | 72 | 352 | 30 | 2750 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.sha256](https://github.com/smol-machines/smolvm/releases/download/v1.41.1/checksums.sha256) | 398 B | `other` |
-| [smolvm-1.41.1-darwin-arm64.tar.gz](https://github.com/smol-machines/smolvm/releases/download/v1.41.1/smolvm-1.41.1-darwin-arm64.tar.gz) | 45.9 MiB | `native/darwin/arm64` |
-| [smolvm-1.41.1-linux-arm64.tar.gz](https://github.com/smol-machines/smolvm/releases/download/v1.41.1/smolvm-1.41.1-linux-arm64.tar.gz) | 54.4 MiB | `native/linux/arm64` |
-| [smolvm-1.41.1-linux-x86_64.tar.gz](https://github.com/smol-machines/smolvm/releases/download/v1.41.1/smolvm-1.41.1-linux-x86_64.tar.gz) | 56.9 MiB | `native/linux/x64` |
-| [smolvm-1.41.1-windows-x86_64.zip](https://github.com/smol-machines/smolvm/releases/download/v1.41.1/smolvm-1.41.1-windows-x86_64.zip) | 45.6 MiB | `native/win/x64` |
+| [checksums.sha256](https://github.com/smol-machines/smolvm/releases/download/v1.41.2/checksums.sha256) | 398 B | `other` |
+| [smolvm-1.41.2-darwin-arm64.tar.gz](https://github.com/smol-machines/smolvm/releases/download/v1.41.2/smolvm-1.41.2-darwin-arm64.tar.gz) | 45.9 MiB | `native/darwin/arm64` |
+| [smolvm-1.41.2-linux-arm64.tar.gz](https://github.com/smol-machines/smolvm/releases/download/v1.41.2/smolvm-1.41.2-linux-arm64.tar.gz) | 54.4 MiB | `native/linux/arm64` |
+| [smolvm-1.41.2-linux-x86_64.tar.gz](https://github.com/smol-machines/smolvm/releases/download/v1.41.2/smolvm-1.41.2-linux-x86_64.tar.gz) | 56.9 MiB | `native/linux/x64` |
+| [smolvm-1.41.2-windows-x86_64.zip](https://github.com/smol-machines/smolvm/releases/download/v1.41.2/smolvm-1.41.2-windows-x86_64.zip) | 45.6 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for smolvm lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:24:16Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:45:33Z._
