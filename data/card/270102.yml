@@ -1,0 +1,185 @@
+about:
+  description: "An embeddable, portable, branchable virtual machine to safely run Agents locally."
+  license: Apache-2.0
+  homepage: https://smolmachines.com
+  head: 80d8b85
+  archived: false
+  latestVersion: "v1.47.7"
+  latestRelease: "v1.47.7"
+  latestPrerelease: "nvidia-preview.1"
+  collectedAt: 2027-01-02T08:29:06Z
+timeline:
+  created: 2025-12-18
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-02
+  lastRelease: 2027-01-02
+  lastPrerelease: 2026-12-31
+popularity:
+  star: 7548
+  watcher: 16
+  fork: 419
+  release: 284
+  contributor: 86
+  pullRequest: 2564
+  issue: 406
+language:
+  Rust: 16816599
+  Shell: 990997
+  C: 597002
+  Python: 242870
+  HTML: 24041
+  Cuda: 20064
+  PowerShell: 11102
+  Awk: 6685
+  Nix: 6561
+  Dockerfile: 4013
+  CSS: 734
+totalBytes: 18720668
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 66
+    mergedPR: 304
+    openPR: 24
+    closedIssue: 44
+    openIssue: 2
+    commit: 0
+  last60d:
+    since: 2026-11-03
+    release: 90
+    mergedPR: 686
+    openPR: 35
+    closedIssue: 92
+    openIssue: 6
+    commit: 0
+  last90d:
+    since: 2026-10-04
+    release: 100
+    mergedPR: 1082
+    openPR: 54
+    closedIssue: 143
+    openIssue: 12
+    commit: 0
+  last180d:
+    since: 2026-07-06
+    release: 100
+    mergedPR: 1823
+    openPR: 63
+    closedIssue: 288
+    openIssue: 15
+    commit: 0
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 2213
+    openPR: 63
+    closedIssue: 386
+    openIssue: 20
+    commit: 0
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 2213
+    openPR: 63
+    closedIssue: 386
+    openIssue: 20
+    commit: 2941
+total:
+  release: 284
+  mergedPR: 2215
+  openPR: 63
+  closedIssue: 386
+  openIssue: 20
+  commit: 2941
+---
+path: /home/runner/.x-repo/github.com/smol-machines/smolvm
+collectedAt: 2027-01-02T08:29:22Z
+loc:
+  Rust:
+    code: 428521
+    comments: 23056
+    blanks: 37744
+    files: 716
+  Sh:
+    code: 22208
+    comments: 4817
+    blanks: 3401
+    files: 160
+  C:
+    code: 13758
+    comments: 750
+    blanks: 382
+    files: 47
+  Json:
+    code: 9853
+    comments: 0
+    blanks: 0
+    files: 5
+  Python:
+    code: 5333
+    comments: 131
+    blanks: 593
+    files: 53
+  Toml:
+    code: 1650
+    comments: 130
+    blanks: 249
+    files: 23
+  CHeader:
+    code: 1461
+    comments: 112
+    blanks: 13
+    files: 7
+  Cuda:
+    code: 477
+    comments: 23
+    blanks: 14
+    files: 5
+  PowerShell:
+    code: 199
+    comments: 14
+    blanks: 13
+    files: 2
+  Html:
+    code: 172
+    comments: 0
+    blanks: 7
+    files: 7
+  AWK:
+    code: 160
+    comments: 7
+    blanks: 0
+    files: 2
+  Nix:
+    code: 157
+    comments: 41
+    blanks: 19
+    files: 2
+  Yaml:
+    code: 89
+    comments: 48
+    blanks: 3
+    files: 3
+  Css:
+    code: 24
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 13530
+    blanks: 3684
+    files: 103
+  Text:
+    code: 0
+    comments: 46
+    blanks: 8
+    files: 2
+total:
+  code: 485594
+  comments: 86601
+  blanks: 49812
+  files: 1138
+---
+
+---
